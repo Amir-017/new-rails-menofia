@@ -21,7 +21,7 @@
     <%= form.textarea :body %>
   </div>
 
-  <!-- ✅ دي أهم تعديل -->
+
   <div>
     <%= form.label :user_id, "Creator", style: "display: block" %>
     <%= form.collection_select :user_id, User.all, :id, :name %>
